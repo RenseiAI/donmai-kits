@@ -6,12 +6,12 @@ api = "rensei.dev/v1"
 
 [kit]
 id = "default/go"
-version = "1.0.0"
+version = "1.0.1"
 name = "Go"
 description = "OSS default foundation kit for Go projects. Detects go.mod and provides Go 1.23, build/test/vet commands, and Go conventions."
 author = "donmai"
 authorIdentity = "did:web:donmai.dev"
-license = "MIT"
+license = "Apache-2.0"
 homepage = "https://donmai.dev"
 repository = "https://github.com/RenseiAI/donmai-kits"
 priority = 70

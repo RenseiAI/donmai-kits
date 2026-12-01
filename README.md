@@ -192,4 +192,4 @@ and the OSS-clean rules.
 
 ## License
 
-[MIT](./LICENSE).
+[Apache-2.0](./LICENSE). See [`NOTICE`](./NOTICE).

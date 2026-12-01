@@ -1,7 +1,7 @@
 ---
 name: ts-nextjs-debugging
 description: Diagnose TypeScript and Next.js type, build, module, React Server Component, test, and hydration failures. Use when Next.js or pnpm gates fail or runtime boundaries break.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"

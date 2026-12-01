@@ -11,12 +11,12 @@ api = "rensei.dev/v1"
 
 [kit]
 id = "default/java"
-version = "1.0.0"
+version = "1.0.1"
 name = "Java"
 description = "OSS default foundation kit for Java projects. Detects pom.xml / build.gradle(.kts) and provides Temurin JDK 17, Maven build/test commands, and Java conventions."
 author = "donmai"
 authorIdentity = "did:web:donmai.dev"
-license = "MIT"
+license = "Apache-2.0"
 homepage = "https://donmai.dev"
 repository = "https://github.com/RenseiAI/donmai-kits"
 priority = 70

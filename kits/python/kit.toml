@@ -12,12 +12,12 @@ api = "rensei.dev/v1"
 
 [kit]
 id = "default/python"
-version = "1.0.0"
+version = "1.0.1"
 name = "Python"
 description = "OSS default foundation kit for Python projects. Detects pyproject.toml / requirements.txt / setup.py and provides Python 3.12 + uv, build/test/lint commands, and Python conventions."
 author = "donmai"
 authorIdentity = "did:web:donmai.dev"
-license = "MIT"
+license = "Apache-2.0"
 homepage = "https://donmai.dev"
 repository = "https://github.com/RenseiAI/donmai-kits"
 priority = 70

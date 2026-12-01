@@ -1,7 +1,7 @@
 ---
 name: typescript-debugging
 description: Diagnose TypeScript compile, module-resolution, declaration, isolated-module, build, and type-check failures. Use when npm or TypeScript gates fail in a Node project.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"
