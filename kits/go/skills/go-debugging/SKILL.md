@@ -1,7 +1,7 @@
 ---
 name: go-debugging
 description: Diagnose Go build, vet, test, race, and module-resolution failures. Use when Go commands fail, hang, or report dependency and checksum drift.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"

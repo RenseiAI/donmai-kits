@@ -11,12 +11,12 @@ api = "rensei.dev/v1"
 
 [kit]
 id = "default/ts-nextjs"
-version = "1.0.0"
+version = "1.0.1"
 name = "TypeScript / Next.js"
 description = "OSS default kit for TypeScript and Next.js projects. Detects next.config.{ts,js,mjs} and package.json#dependencies.next."
 author = "donmai"
 authorIdentity = "did:web:donmai.dev"
-license = "MIT"
+license = "Apache-2.0"
 homepage = "https://donmai.dev"
 repository = "https://github.com/RenseiAI/donmai-kits"
 priority = 80

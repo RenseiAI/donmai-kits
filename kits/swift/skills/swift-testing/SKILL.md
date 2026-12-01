@@ -1,7 +1,7 @@
 ---
 name: swift-testing
 description: Author and debug Swift tests — Swift Testing units, XCUITest UI flows, snapshot regressions, and Swift 6 strict-concurrency data-race errors. Use when swift/xcodebuild test commands fail, snapshots mismatch, UI tests flake, or the compiler reports a data race.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"

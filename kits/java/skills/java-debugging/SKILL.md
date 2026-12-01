@@ -1,7 +1,7 @@
 ---
 name: java-debugging
 description: Diagnose Java compile, Maven, Gradle, dependency, JDK-version, and test failures. Use when JVM project builds fail, hang, or resolve incompatible artifacts.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"

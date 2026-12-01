@@ -1,7 +1,7 @@
 ---
 name: ruby-debugging
 description: Diagnose Ruby load, Bundler resolution, RuboCop, and RSpec failures. Use when gem installation, requires, linting, or Ruby tests fail or hang.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"

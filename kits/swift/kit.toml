@@ -26,12 +26,12 @@ api = "rensei.dev/v1"
 # push as the credential fix so one main-push diff heals signing end to end.
 [kit]
 id = "default/swift"
-version = "1.1.2"
+version = "1.1.3"
 name = "Swift"
 description = "OSS default foundation kit for Swift Package Manager projects. Detects Package.swift and provides a pinned Swift 6 toolchain (via swiftly), build/test/format commands, and Swift conventions. Scope: Swift logic modules build/test on Linux; iOS/macOS app build, UI test, and screenshot are macOS-pool only."
 author = "donmai"
 authorIdentity = "did:web:donmai.dev"
-license = "MIT"
+license = "Apache-2.0"
 homepage = "https://donmai.dev"
 repository = "https://github.com/RenseiAI/donmai-kits"
 priority = 70

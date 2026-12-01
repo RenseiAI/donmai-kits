@@ -12,12 +12,12 @@ api = "rensei.dev/v1"
 
 [kit]
 id = "default/typescript"
-version = "1.0.0"
+version = "1.0.1"
 name = "TypeScript"
 description = "OSS default foundation kit for TypeScript / Node projects. Detects tsconfig.json + package.json and provides Node 22, build/test/typecheck commands, and TS conventions."
 author = "donmai"
 authorIdentity = "did:web:donmai.dev"
-license = "MIT"
+license = "Apache-2.0"
 homepage = "https://donmai.dev"
 repository = "https://github.com/RenseiAI/donmai-kits"
 priority = 70

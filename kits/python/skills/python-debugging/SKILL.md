@@ -1,7 +1,7 @@
 ---
 name: python-debugging
 description: Diagnose Python import, environment, type-check, lint, collection, and test failures. Use when pytest, mypy, ruff, or module loading fails or hangs.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"

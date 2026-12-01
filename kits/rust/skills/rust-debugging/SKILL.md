@@ -1,7 +1,7 @@
 ---
 name: rust-debugging
 description: Diagnose Rust compile, borrow-checker, trait, Clippy, formatting, and test failures. Use when Cargo commands fail or report lifetime, bound, lint, or test errors.
-license: MIT
+license: Apache-2.0
 metadata:
   author: donmai
   version: "1.0.0"
